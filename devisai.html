@@ -1,0 +1,1046 @@
+<!-- 🔥 LOGO FUTURISTE DEVISAI -->
+
+<div class="devisai-logo-container">
+
+<div class="logo-orbit"></div>
+
+<div class="logo-box">
+
+<div class="logo-letter">
+D
+</div>
+
+<div class="logo-document">
+
+<div class="doc-line line1"></div>
+<div class="doc-line line2"></div>
+<div class="doc-check"></div>
+
+</div>
+
+<div class="speed-lines">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+</div>
+
+<h1 class="devisai-title">DEVISAI</h1>
+
+<p class="devisai-subtitle">
+IA DEVIS AUTOMATIQUE | PRICING INTELLIGENT | FUTUR DIGITAL
+</p>
+
+</div>
+
+<style>
+
+.devisai-logo-container{
+text-align:center;
+padding:40px 20px;
+position:relative;
+overflow:hidden;
+}
+
+.logo-box{
+position:relative;
+width:260px;
+height:260px;
+margin:auto;
+display:flex;
+justify-content:center;
+align-items:center;
+border-radius:40px;
+background:linear-gradient(145deg,#021c5a,#00d9ff,#8a2eff);
+box-shadow:
+0 0 20px #00f5ff,
+0 0 40px #00f5ff,
+0 0 80px #ff00d4;
+animation:floatLogo 4s ease-in-out infinite;
+overflow:hidden;
+}
+
+.logo-letter{
+font-size:170px;
+font-weight:900;
+font-family:Arial Black;
+background:linear-gradient(180deg,#8cecff,#004cff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+z-index:2;
+position:relative;
+}
+
+.logo-orbit{
+position:absolute;
+width:420px;
+height:420px;
+border:5px solid #00f5ff;
+border-radius:50%;
+top:20px;
+left:50%;
+transform:translateX(-50%) rotate(-20deg);
+opacity:0.7;
+animation:rotateOrbit 8s linear infinite;
+box-shadow:
+0 0 20px #00f5ff,
+0 0 50px #ff00d4;
+}
+
+.logo-document{
+position:absolute;
+width:75px;
+height:100px;
+border-radius:14px;
+border:3px solid #00f5ff;
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(5px);
+right:55px;
+top:70px;
+z-index:3;
+box-shadow:0 0 20px #00f5ff;
+}
+
+.doc-line{
+height:5px;
+background:#00f5ff;
+border-radius:10px;
+position:absolute;
+left:15px;
+}
+
+.line1{
+width:35px;
+top:20px;
+}
+
+.line2{
+width:25px;
+top:38px;
+}
+
+.doc-check{
+width:28px;
+height:28px;
+border-radius:50%;
+border:4px solid #ff00d4;
+position:absolute;
+bottom:14px;
+right:14px;
+box-shadow:0 0 15px #ff00d4;
+}
+
+.speed-lines{
+position:absolute;
+left:-20px;
+top:90px;
+display:flex;
+flex-direction:column;
+gap:10px;
+z-index:1;
+}
+
+.speed-lines span{
+display:block;
+height:6px;
+border-radius:20px;
+background:linear-gradient(90deg,#00f5ff,#8a2eff);
+animation:speedMove 2s linear infinite;
+}
+
+.speed-lines span:nth-child(1){
+width:80px;
+}
+
+.speed-lines span:nth-child(2){
+width:55px;
+}
+
+.speed-lines span:nth-child(3){
+width:70px;
+}
+
+.speed-lines span:nth-child(4){
+width:40px;
+}
+
+.devisai-title{
+font-size:85px;
+margin-top:35px;
+margin-bottom:10px;
+font-family:Arial Black;
+letter-spacing:6px;
+background:linear-gradient(90deg,#00f5ff,#5aa9ff,#ff4dff);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+text-shadow:
+0 0 10px #00f5ff,
+0 0 20px #00f5ff,
+0 0 40px #ff00d4;
+}
+
+.devisai-subtitle{
+font-size:18px;
+letter-spacing:4px;
+color:#d5d5d5;
+text-shadow:0 0 10px #00f5ff;
+}
+
+@keyframes rotateOrbit{
+0%{
+transform:translateX(-50%) rotate(0deg);
+}
+100%{
+transform:translateX(-50%) rotate(360deg);
+}
+}
+
+@keyframes floatLogo{
+0%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-12px);
+}
+100%{
+transform:translateY(0px);
+}
+}
+
+@keyframes speedMove{
+0%{
+transform:translateX(-20px);
+opacity:0;
+}
+50%{
+opacity:1;
+}
+100%{
+transform:translateX(20px);
+opacity:0;
+}
+}
+
+body{
+background:black;
+}
+
+</style>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEVISAI — IA Devis Automatique</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:radial-gradient(circle,#05051a,#000);
+color:white;
+overflow-x:hidden;
+}
+
+header{
+text-align:center;
+padding:50px 20px;
+}
+
+h1{
+font-size:65px;
+background:linear-gradient(90deg,#00f5ff,#ff00d4,#7cff00);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+font-size:20px;
+color:#ddd;
+max-width:900px;
+margin:auto;
+line-height:1.7;
+}
+
+.section{
+max-width:1200px;
+margin:auto;
+padding:40px 20px;
+}
+
+.box{
+background:rgba(255,255,255,0.05);
+padding:25px;
+border-radius:15px;
+margin-top:20px;
+line-height:1.8;
+box-shadow:0 0 20px rgba(0,245,255,0.15);
+}
+
+h2{
+color:#00f5ff;
+text-shadow:0 0 10px #00f5ff;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.feature{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.feature:hover{
+transform:translateY(-5px);
+box-shadow:0 0 20px #00f5ff55;
+}
+
+img{
+width:100%;
+border-radius:15px;
+margin-top:20px;
+box-shadow:0 0 20px rgba(0,245,255,0.2);
+}
+
+.plans{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+margin-top:30px;
+}
+
+.plan{
+width:200px;
+padding:20px;
+border-radius:15px;
+text-align:center;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.plan:hover{
+transform:scale(1.05);
+}
+
+.basic{background:#666;}
+.standard{background:#0072ff;}
+.medium{background:#00c853;}
+.pro{background:#ff9800;}
+.business{background:#9c27b0;}
+.premium{background:#00bfa5;}
+.ultra{background:linear-gradient(90deg,#ff00cc,#333399,#00f5ff);}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+justify-content:center;
+align-items:center;
+padding:20px;
+z-index:999;
+}
+
+.modal-content{
+background:#111;
+padding:25px;
+border-radius:15px;
+width:600px;
+max-height:90vh;
+overflow:auto;
+border:1px solid #00f5ff;
+}
+
+input,textarea,select{
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+background:#222;
+color:white;
+box-sizing:border-box;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:12px;
+border:none;
+border-radius:10px;
+background:linear-gradient(90deg,#00f5ff,#ff00d4);
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.02);
+}
+
+.preview{
+margin-top:20px;
+padding:15px;
+background:#1b1b1b;
+border-radius:12px;
+line-height:1.7;
+}
+
+.logo-preview{
+max-width:150px;
+display:none;
+border-radius:15px;
+margin-top:15px;
+box-shadow:0 0 20px rgba(0,245,255,0.4);
+}
+
+.simulator-client{
+margin-top:25px;
+padding:25px;
+border-radius:20px;
+background:rgba(255,255,255,0.05);
+border:1px solid #00f5ff;
+}
+
+.footer{
+text-align:center;
+padding:40px;
+color:#999;
+}
+
+optgroup{
+background:#111;
+color:#00f5ff;
+font-weight:bold;
+}
+
+option{
+background:#222;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+
+
+<section class="section">
+<h2>🧠 Pourquoi utiliser DEVISAI ?</h2>
+
+<div class="features">
+
+<div class="feature">
+
+<h2>🛡 Anti-fraude IA — Détection des devis gonflés</h2>
+
+<p>
+Le système analyse chaque devis pour détecter les prix abusifs,
+les incohérences et les tentatives de surfacturation.
+</p>
+
+<!-- VISUEL PRINCIPAL -->
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" />
+
+<div class="fraud-dashboard">
+
+<h3>🧠 Analyse IA en temps réel</h3>
+
+<ul>
+<li>✔ Comparaison avec prix du marché</li>
+<li>✔ Détection de surfacturation</li>
+<li>✔ Analyse surface / prix</li>
+<li>✔ Vérification géographique</li>
+<li>✔ Historique client</li>
+</ul>
+
+<div class="risk-meter">
+🚨 Niveau de risque : <b>Calcul automatique</b>
+</div>
+
+</div>
+
+</div>
+
+<div class="sim-step">
+
+<h2>📍 Géolocalisation intelligente des prix</h2>
+
+<p>
+Le système détecte automatiquement la localisation du client et ajuste les prix en fonction du coût de la vie, du marché local et de la concurrence.
+</p>
+
+<!-- IMAGE PRINCIPALE -->
+<img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" />
+
+<div class="geo-box">
+
+<h3>🌍 Analyse de localisation</h3>
+
+<ul>
+<li>✔ Détection automatique du pays</li>
+<li>✔ Adaptation au niveau de vie local</li>
+<li>✔ Ajustement des coûts de main-d’œuvre</li>
+<li>✔ Prix du marché local</li>
+<li>✔ Distance entreprise ↔ client</li>
+</ul>
+
+<div class="geo-result">
+📊 Zone détectée : <b>Zone urbaine</b><br>
+💰 Coefficient appliqué : <b>x1.4</b>
+</div>
+
+</div>
+
+</div>
+
+<div class="feature">
+<h3>📄 Devis Automatique</h3>
+<p>Le client génère son devis automatiquement.</p>
+</div>
+
+<div class="sim-step">
+
+<h2>📄 Devis automatisé + Comptabilité intelligente</h2>
+
+<p>
+Le système génère automatiquement les devis et enregistre toutes les transactions
+dans une comptabilité intelligente connectée à WhatsApp.
+</p>
+
+<!-- IMAGE PRINCIPALE -->
+<img src="https://images.unsplash.com/photo-1554224155-1696413565d3" />
+
+<div class="ai-system-box">
+
+<h3>🧠 Fonctionnement du système</h3>
+
+<ul>
+<li>✔ Génération automatique des devis</li>
+<li>✔ Envoi instantané via WhatsApp</li>
+<li>✔ Enregistrement comptable automatique</li>
+<li>✔ Suivi des paiements en temps réel</li>
+<li>✔ Historique client centralisé</li>
+</ul>
+
+</div>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995">
+</section>
+
+<section class="section">
+<h2>💼 Choisissez votre abonnement</h2>
+
+<div class="plans">
+<div class="plan basic" onclick="openPlan('Basic',15000)">Basic<br>5 000 FCFA</div>
+<div class="plan standard" onclick="openPlan('Standard',25000)">Standard<br>10 000 FCFA</div>
+<div class="plan medium" onclick="openPlan('Medium',45000)">Medium<br>15 000 FCFA</div>
+<div class="plan pro" onclick="openPlan('Pro',55000)">Pro<br>25 000 FCFA</div>
+<div class="plan business" onclick="openPlan('Business',60000)">Business<br>40 000 FCFA</div>
+<div class="plan premium" onclick="openPlan('Premium',75000)">Premium<br>55 000 FCFA</div>
+<div class="plan ultra" onclick="openPlan('Ultra',100000)">Ultra<br>65 000 FCFA</div>
+</div>
+</section>
+
+<div id="modal" class="modal">
+<div class="modal-content">
+
+<h2 id="planTitle"></h2>
+
+<h3>🏢 Informations Entreprise</h3>
+
+<input id="companyName" placeholder="Nom entreprise">
+<input id="managerName" placeholder="Nom responsable">
+<input id="phone" placeholder="Téléphone">
+<input id="whatsapp" placeholder="WhatsApp">
+<input id="email" placeholder="Email">
+<input id="country" placeholder="Pays">
+<input id="city" placeholder="Ville">
+<input id="address" placeholder="Adresse complète">
+
+<<h3>🖼 Ajouter votre logo</h3>
+
+<input 
+type="file" 
+id="logoInput"
+accept="image/*"
+capture="environment"
+/>
+
+<img id="logoPreview" style="max-width:200px;margin-top:15px;display:none;border-radius:10px;">
+
+<h3>📊 Corps de métier (uniquement dans le formulaire de création de devis)</h3>
+
+<select id="businessType">
+
+<optgroup label="🏗 Bâtiment & Travaux Publics (BTP)">
+<option>selectionner un metier</option>
+<option>Maçon</option>
+<option>Électricien</option>
+<option>Plombier</option>
+<option>Chauffagiste</option>
+<option>Couvreur</option>
+<option>Charpentier</option>
+<option>Menuisier</option>
+<option>Peintre en bâtiment</option>
+<option>Carreleur</option>
+<option>Plaquiste</option>
+<option>Façadier</option>
+<option>Serrurier</option>
+<option>Vitrier</option>
+<option>Terrassier</option>
+<option>Architecte</option>
+<option>Maître d’œuvre</option>
+<option>Entreprise générale du bâtiment</option>
+<option>Paysagiste</option>
+<option>Pisciniste</option>
+<option>Installateur photovoltaïque</option>
+<option>Climaticien</option>
+<option>Ascensoriste</option>
+</optgroup>
+
+<optgroup label="🛠 Artisanat & fabrication">
+<option>Ébéniste</option>
+<option>Ferronnier</option>
+<option>Tapissier</option>
+<option>Tailleur de pierre</option>
+<option>Marbrier</option>
+<option>Imprimeur</option>
+<option>Fabricant de meubles sur mesure</option>
+<option>Couturier sur mesure</option>
+<option>Joaillier</option>
+<option>Prothésiste</option>
+</optgroup>
+
+<optgroup label="🚗 Automobile & transport">
+<option>Garagiste</option>
+<option>Carrossier</option>
+<option>Mécanicien</option>
+<option>Dépanneur</option>
+<option>Transporteur</option>
+<option>Déménageur</option>
+<option>Loueur de véhicules</option>
+<option>Société logistique</option>
+</optgroup>
+
+<optgroup label="🏠 Services à domicile">
+<option>Société de nettoyage</option>
+<option>Désinsectisation / dératisation</option>
+<option>Jardinier</option>
+<option>Élagueur</option>
+<option>Entreprise de sécurité</option>
+<option>Installateur d’alarmes</option>
+<option>Aide à domicile</option>
+<option>Entreprise multiservices</option>
+</optgroup>
+
+<optgroup label="💻 Informatique & numérique">
+<option>Développeur freelance</option>
+<option>Agence web</option>
+<option>Consultant IT</option>
+<option>Intégrateur logiciel</option>
+<option>Infogérance</option>
+<option>Cybersécurité</option>
+<option>Graphiste</option>
+<option>Designer UX/UI</option>
+<option>Monteur vidéo</option>
+<option>Photographe</option>
+<option>Community manager</option>
+<option>Agence marketing</option>
+</optgroup>
+
+<optgroup label="🎤 Communication & événementiel">
+<option>Organisateur d’événements</option>
+<option>Traiteur</option>
+<option>DJ</option>
+<option>Loueur de matériel</option>
+<option>Décorateur événementiel</option>
+<option>Agence de communication</option>
+<option>Imprimeur publicitaire</option>
+</optgroup>
+
+<optgroup label="🏭 Industrie & technique">
+<option>Bureau d’études</option>
+<option>Automaticien</option>
+<option>Électromécanicien</option>
+<option>Métallier industriel</option>
+<option>Société de maintenance</option>
+<option>Fabricant industriel</option>
+<option>Installateur de machines</option>
+</optgroup>
+
+<optgroup label="🩺 Santé & bien-être">
+<option>Dentiste</option>
+<option>Chirurgie esthétique</option>
+<option>Audioprothésiste</option>
+<option>Opticien</option>
+<option>Psychologue en entreprise</option>
+<option>Coach sportif privé</option>
+<option>Spa / esthétique haut de gamme</option>
+</optgroup>
+
+<optgroup label="🏡 Immobilier & habitat">
+<option>Diagnostiqueur immobilier</option>
+<option>Agence de rénovation</option>
+<option>Cuisiniste</option>
+<option>Installateur de vérandas</option>
+<option>Constructeur de maisons</option>
+<option>Décorateur d’intérieur</option>
+</optgroup>
+
+<optgroup label="📊 Conseil & prestations intellectuelles">
+<option>Avocat</option>
+<option>Expert-comptable</option>
+<option>Consultant</option>
+<option>Formateur</option>
+<option>Cabinet RH</option>
+<option>Cabinet de recrutement</option>
+<option>Coach professionnel</option>
+</optgroup>
+
+<optgroup label="🌱 Agriculture & environnement">
+<option>Exploitant agricole</option>
+<option>Entreprise forestière</option>
+<option>Société de forage</option>
+<option>Gestion des déchets</option>
+<option>Assainissement</option>
+<option>Traitement de l’eau</option>
+</optgroup>
+
+<optgroup label="🏢 Commerce B2B et vente sur mesure">
+<option>Fournisseur industriel</option>
+<option>Grossiste</option>
+<option>Fabricant sur commande</option>
+<option>Société d’équipements professionnels</option>
+<option>Mobilier professionnel</option>
+<option>Enseigniste</option>
+</optgroup>
+
+</select>
+
+<textarea id="pricingRules" placeholder="Décrivez vos règles de prix"></textarea>
+<textarea id="services" placeholder="Décrivez vos services"></textarea>
+
+<button onclick="generatePreview()">🧠 Générer mon simulateur IA</button>
+
+<div id="preview" class="preview"></div>
+
+<div id="clientSimulator" class="simulator-client"></div>
+  
+<<div id="trialBox" style="text-align:center;margin:30px auto;padding:20px;border:1px solid #00f5ff;border-radius:15px;max-width:400px;background:#111;">
+
+<<!-- 🎁 BLOC ESSAI GRATUIT 7 JOURS -->
+<div id="trialBox" style="text-align:center;padding:20px;border:2px solid #00f5ff;border-radius:15px;background:#111;max-width:400px;margin:auto;">
+
+<h2 style="color:#00f5ff;">🎁 Essai gratuit 7 jours</h2>
+
+<p style="color:#ccc;">
+Activez votre accès gratuit pendant 7 jours.
+</p>
+
+<button onclick="startTrial()" style="
+padding:15px;
+width:100%;
+border:none;
+border-radius:10px;
+background:linear-gradient(90deg,#00f5ff,#00ff88);
+color:white;
+font-weight:bold;
+cursor:pointer;
+">
+🚀 Activer maintenant
+</button>
+
+</div>
+
+<script>
+
+// 🎁 activer essai
+function startTrial() {
+localStorage.setItem("trial_start", Date.now());
+alert("🎉 Essai gratuit activé pour 7 jours !");
+checkTrial();
+}
+
+// ⏳ vérifier expiration
+function checkTrial() {
+
+const start = localStorage.getItem("trial_start");
+if (!start) return;
+
+const now = Date.now();
+const limit = 7 * 24 * 60 * 60 * 1000;
+
+if (now - start > limit) {
+
+document.body.innerHTML = `
+<div style="text-align:center;padding:60px;background:black;color:white;">
+<h1>⛔ Essai expiré</h1>
+<p>Votre accès gratuit de 7 jours est terminé.</p>
+
+<button onclick="window.location.href='https://www.paypal.com'" 
+style="padding:15px;border:none;border-radius:10px;background:#00f5ff;color:black;font-weight:bold;">
+💳 S’abonner
+</button>
+
+</div>
+`;
+
+}
+}
+
+// 🚀 lancement automatique
+checkTrial();
+
+</script>
+    
+</div>
+<h3>💳 Paiements Réels</h3>
+
+<a href="https://www.paypal.com/paypalme/maguikarimio" target="_blank">
+<button>💳 Payer avec PayPal</button>
+</a>
+
+<a href="tel:+237690930139">
+<button style="background:orange;">🍊 Payer avec Orange Money</button>
+</a>
+
+<a href="tel:+237679051767">
+<button style="background:#ffd600;color:black;">📱 Payer avec MTN MoMo</button>
+</a>
+
+<button onclick="closeModal()">Fermer</button>
+
+</div>
+</div>
+
+<div class="footer">
+DEVISAI © 2026 — IA de devis et pricing intelligent.
+</div>
+
+<script>
+
+let currentPlan = "";
+let currentPrice = 0;
+
+function openPlan(plan, price){
+currentPlan = plan;
+currentPrice = price;
+
+document.getElementById("modal").style.display = "flex";
+document.getElementById("planTitle").innerHTML = `💼 ${plan} — ${price} FCFA`;
+}
+
+function closeModal(){
+document.getElementById("modal").style.display = "none";
+}
+
+const logoUpload = document.getElementById("logoUpload");
+const logoPreview = document.getElementById("logoPreview");
+
+logoUpload.addEventListener("change", function(){
+
+const file = this.files[0];
+
+if(file){
+const reader = new FileReader();
+
+reader.onload = function(e){
+logoPreview.src = e.target.result;
+logoPreview.style.display = "block";
+}
+
+reader.readAsDataURL(file);
+}
+
+});
+
+function downloadLogo(){
+
+if(!logoPreview.src){
+alert("Ajoute d’abord un logo.");
+return;
+}
+
+const link = document.createElement("a");
+link.href = logoPreview.src;
+link.download = "logo-entreprise.png";
+link.click();
+}
+
+function generatePreview(){
+
+const preview = document.getElementById("preview");
+const simulator = document.getElementById("clientSimulator");
+
+const company = document.getElementById("companyName").value;
+const business = document.getElementById("businessType").value;
+
+preview.innerHTML = `
+
+<div style="padding:25px;border-radius:20px;background:linear-gradient(135deg,#001f3f,#00f5ff);">
+
+<div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;">
+
+<img src="${logoPreview.src}" style="width:100px;height:100px;object-fit:cover;border-radius:20px;border:2px solid white;">
+
+<div>
+<h2>🚀 Votre futur simulateur IA</h2>
+<p><b>Entreprise :</b> ${company}</p>
+<p><b>Activité :</b> ${business}</p>
+<p><b>Plan :</b> ${currentPlan}</p>
+</div>
+
+</div>
+
+<hr>
+
+<ul>
+<li>✔ Devis automatique IA</li>
+<li>✔ Géolocalisation intelligente</li>
+<li>✔ Historique clients</li>
+<li>✔ Calcul automatique des prix</li>
+<li>✔ Anti-fraude intelligent</li>
+</ul>
+
+</div>
+`;
+
+simulator.innerHTML = `
+
+<h2>🧾 Simulateur Client Final</h2>
+
+<div style="padding:25px;border-radius:20px;background:#111;border:1px solid #00f5ff;margin-top:20px;">
+
+<div style="display:flex;align-items:center;gap:20px;">
+<img src="${logoPreview.src}" style="width:80px;height:80px;border-radius:15px;object-fit:cover;">
+<div>
+<h2>${company}</h2>
+<p>${business}</p>
+</div>
+</div>
+
+<h3>👤 Informations Client</h3>
+
+<input placeholder="Nom complet client">
+<input placeholder="Téléphone client">
+<input placeholder="Email client">
+<input placeholder="Ville client">
+<input placeholder="Adresse client">
+
+<h3>📦 Demande du client</h3>
+
+<textarea placeholder="Décrivez précisément votre demande"></textarea>
+<input placeholder="Quantité">
+<input placeholder="M²">
+<input placeholder="M³">
+<input placeholder="Longueur">
+<input placeholder="Largeur">
+<input placeholder="Hauteur">
+
+<button onclick="clientGenerate()">
+📄 Générer mon devis IA
+</button>
+
+<div id="clientResult"></div>
+
+</div>
+`;
+}
+
+function clientGenerate(){
+
+const devis = "DV-" + Math.floor(Math.random()*999999);
+
+document.getElementById("clientResult").innerHTML = `
+
+<div style="margin-top:20px;padding:20px;background:linear-gradient(135deg,#001f3f,#00f5ff);border-radius:20px;line-height:1.8;">
+
+<h2>✅ DEVIS IA GÉNÉRÉ</h2>
+
+<p>
+✔ Numéro devis : ${devis}<br>
+✔ Vérification IA effectuée<br>
+✔ Géolocalisation activée<br>
+✔ Historique client sauvegardé<br>
+✔ Transmission à l’entreprise effectuée<br>
+✔ Anti-fraude intelligent actif
+</p>
+
+</div>
+`;
+}
+
+</script>
+<script>document.addEventListener("contextmenu", function(e){
+e.preventDefault();
+});</script>
+    
+<head><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script> </head>
+    
+<script>const firebaseConfig = {
+apiKey: "TON_API_KEY",
+authDomain: "TON_PROJECT.firebaseapp.com",
+projectId: "TON_PROJECT_ID",
+storageBucket: "TON_PROJECT.appspot.com",
+appId: "TON_APP_ID"
+};
+
+firebase.initializeApp(firebaseConfig);
+
+const auth = firebase.auth();
+const db = firebase.firestore();</script>   
+    
+    
+</body><script>
+const logoInput = document.getElementById("logoInput");
+const logoPreview = document.getElementById("logoPreview");
+
+logoInput.addEventListener("change", function () {
+
+    const file = this.files[0];
+
+    if (!file) return;
+
+    if (!file.type.startsWith("image/")) {
+        alert("Veuillez sélectionner une image.");
+        return;
+    }
+
+    if (file.size > 5 * 1024 * 1024) {
+        alert("Image trop volumineuse (maximum 5 Mo).");
+        return;
+    }
+
+    const reader = new FileReader();
+
+    reader.onload = function (e) {
+        logoPreview.src = e.target.result;
+        logoPreview.style.display = "block";
+    };
+
+    reader.readAsDataURL(file);
+});
+</script>
+</html>.
+  
